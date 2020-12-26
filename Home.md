@@ -6,6 +6,8 @@
 * Etude d'un guichet automatique de banque.
 > 1. [Identification des acteurs du GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Identification-des-acteurs-du-GAB)
 > 2. [Diagramme de contexte statique du GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Diagramme-de-contexte-statique)
+> 3. [Réalisation de diagrammes de cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Realisation-de-diagrammes-de-cas-d'utilisation)
+
 
 
 
