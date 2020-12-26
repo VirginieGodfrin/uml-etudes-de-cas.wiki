@@ -1,10 +1,11 @@
-# Welcome to the uml-etudes-de-cas wiki!
+# Welcome to the uml etudes de cas wiki!
 
 ## Point de vue fonctionnel
 ### Modélisation fonctionnelle: étude de cas
 * [Principes et définitions de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Principes-et-d%C3%A9finitions-de-base.)
 * Etude d'un guichet automatique de banque.
 > 1. [Identification des acteurs du GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Identification-des-acteurs-du-GAB)
+> 2. [Diagramme de contexte statique du GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Diagramme-de-contexte-statique)
 
 
 
