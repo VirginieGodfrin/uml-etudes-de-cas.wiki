@@ -17,5 +17,5 @@ L'acteur est celui qui bénéficie de l'utilisation du système.
 
 ### Acteur principal ou secondaire
 
-Nous appelons acteur pincipal celuinpour qui le cas d'utilisation produit un resultat observable. Par opposition, nous qualifions d'acteurs secondaires les autres participants du cas d'utilisation.
+Nous appelons acteur pincipal celui pour qui le cas d'utilisation produit un résultat observable. Par opposition, nous qualifions d'acteurs secondaires les autres participants du cas d'utilisation.
 
