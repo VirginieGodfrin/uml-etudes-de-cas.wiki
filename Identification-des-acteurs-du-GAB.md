@@ -1,4 +1,3 @@
-# 1 Identification des acteurs du GAB
 * Le premier acteur évident: Porteur de Carte.
 * Le deuxième acteur: Client Banque.
 * Les transactions sont sécurisées.
