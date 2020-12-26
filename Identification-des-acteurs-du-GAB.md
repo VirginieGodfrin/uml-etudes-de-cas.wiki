@@ -9,6 +9,8 @@
 ***
 
 L'identification des acteurs obligue à fixer précisement la frontière entre le système à l'étude et son environnement.
+
 Eliminer autant que possible les acteurs physiques au profit des acteurs logiques.
+
 L'acteur est celui qui bénéficie de l'utilisation du système.
 
