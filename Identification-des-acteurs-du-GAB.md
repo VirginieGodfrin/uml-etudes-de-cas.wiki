@@ -13,3 +13,9 @@ Eliminer autant que possible les acteurs physiques au profit des acteurs logique
 
 L'acteur est celui qui bénéficie de l'utilisation du système.
 
+***
+
+### Acteur principal ou secondaire
+
+Nous appelons acteur pincipal celuinpour qui le cas d'utilisation produit un resultat observable. Par opposition, nous qualifions d'acteurs secondaires les autres participants du cas d'utilisation.
+
