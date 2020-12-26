@@ -2,8 +2,8 @@
 * Le premier acteur évident: Porteur de Carte.
 * Le deuxième acteur: Client Banque.
 * Les transactions sont sécurisées.
-> > Le système d'authorisation global Carte Banquaire.
-> > Le système d'information de la banque.
+* * Le système d'authorisation global Carte Banquaire.
+* * Le système d'information de la banque.
 * Action de maintenance; Opérateur de maintenance.
 
 ***
