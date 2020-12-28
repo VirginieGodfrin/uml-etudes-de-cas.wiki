@@ -8,6 +8,7 @@
 > 2. [Diagramme de contexte statique du GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Diagramme-de-contexte-statique)
 > 3. [Réalisation de diagrammes de cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Realisation-de-diagrammes-de-cas-d'utilisation)
 > 4. [Description textuelle des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/use-case-retirer-de-l-argent.pdf)
+> 5. [Description graphique des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Description-graphique-des-cas-d'utilisation) 
 
 
 
