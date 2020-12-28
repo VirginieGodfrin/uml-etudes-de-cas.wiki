@@ -13,6 +13,7 @@ Si on examine la description textuelle de _Retirer de l'argent_, on peut identif
 
 ### Extension entre cas d'utilisation : `<< extend >>`
 Le _client de la banque_ à la possibilité de _Consulter son solde_. La relation d'extention va l'intercaler à l'intérieur de _Retirer de l'argent_ au point d'extension "Verifiation montant". Ce point d'extension doit être déclarer dans la description textuelle.
+
 > ...
 >
 > 7. Le SI banque donne son accord et indique le solde hebdomadaire
@@ -26,5 +27,7 @@ Le _client de la banque_ à la possibilité de _Consulter son solde_. La relatio
 > 10. Le GAB contrôle le montant demandé par rapport au solde hebdomadaire.
 >
 > ...
+
+![Relation d'extension entre cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!13-Relation%20d'extension%20entre%20cas%20d'utilisation.png)
 
 
