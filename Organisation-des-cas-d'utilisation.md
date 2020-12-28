@@ -1,5 +1,7 @@
 Il est possible de détailler, organiser les cas d'utilisation en:
+
 Ajoutant des relation d'inclusion, d'extension, généralisation.
+
 Les regroupant en packages (blocs fonctionnels).
 
 La relation d'inclusion: `<<include>>` le cas d'utilisation de base en incorpore un autre de façon obligatoire à un endroit spécifié dans son enchaînement.
