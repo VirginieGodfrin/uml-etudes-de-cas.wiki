@@ -9,6 +9,9 @@
 > 3. [Réalisation de diagrammes de cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Realisation-de-diagrammes-de-cas-d'utilisation)
 > 4. [Description textuelle des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/use-case-retirer-de-l-argent.pdf)
 > 5. [Description graphique des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Description-graphique-des-cas-d'utilisation) 
+> 6. [Organisation des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Organisation-des-cas-d'utilisation)
+
+
 
 
 
