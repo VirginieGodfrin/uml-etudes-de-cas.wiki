@@ -10,3 +10,14 @@ le cas d'utilisation de base en incorpore un autre de façon obligatoire à un e
 
 Si on examine la description textuelle de _Retirer de l'argent_, on peut identifier un cas d'utilisation commun aux _Porteur de carte_ et _Client banque_ : _S'authentifier_.
 [Ex: retirer de l'argent et s'authentifier](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Inclusion-entre-cas-d'utilisation)
+
+### Extension entre cas d'utilisation : `<< extend >>`
+Le _client de la banque_ à la possibilité de _Consulter son solde_. La relation d'extention va l'intercaler à l'intérieur de _Retirer de l'argent_ au point d'extension "Verifiation montant". Ce point d'extension doit être déclarer dans la description textuelle.
+> ...
+> 7. Le SI banque donne son accord et indique le solde hebdomadaire
+> 8. Le GAB demande au Client Banque de saisir le montant désiré du retrait.
+> Point d'extension : Vérification du solde
+> 9. Le Client Banque saisit le montant désiré du retrait.
+> 10. Le GAB contrôle le montant demandé par rapport au solde hebdomadaire.
+> ...
+
