@@ -16,15 +16,15 @@ Le _client de la banque_ à la possibilité de _Consulter son solde_. La relatio
 > ...
 
 > 7. Le SI banque donne son accord et indique le solde hebdomadaire
-
+>
 > 8. Le GAB demande au Client Banque de saisir le montant désiré du retrait.
-
+>
 > Point d'extension : Vérification du solde
-
+>
 > 9. Le Client Banque saisit le montant désiré du retrait.
-
+>
 > 10. Le GAB contrôle le montant demandé par rapport au solde hebdomadaire.
-
+>
 > ...
 
 
