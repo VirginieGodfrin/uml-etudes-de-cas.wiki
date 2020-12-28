@@ -14,7 +14,7 @@ Si on examine la description textuelle de _Retirer de l'argent_, on peut identif
 ### Extension entre cas d'utilisation : `<< extend >>`
 Le _client de la banque_ à la possibilité de _Consulter son solde_. La relation d'extention va l'intercaler à l'intérieur de _Retirer de l'argent_ au point d'extension "Verifiation montant". Ce point d'extension doit être déclarer dans la description textuelle.
 > ...
-
+>
 > 7. Le SI banque donne son accord et indique le solde hebdomadaire
 >
 > 8. Le GAB demande au Client Banque de saisir le montant désiré du retrait.
