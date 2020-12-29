@@ -36,6 +36,7 @@ Déposer de l'argent : cas d'utilisation généralisé - abstrait - italique
 
 ![Relation d'extension entre cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!14-relation%20de%20generalisation%20entre%20cas%20d'utilisation.png)
 
-
+### Diagramme d'utilisation du _Client banque_:
+![Cas d'utilisation du client banque](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!15-%20ud%20Client%20Banque.png)
 
 
