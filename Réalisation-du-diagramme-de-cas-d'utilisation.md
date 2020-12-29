@@ -4,3 +4,7 @@ Identifier un gros cas d'utilisation qui contient la totalité du déroulement n
 
 La flèche de navigabilité sur l'association avec l'acteur non-humain Gestion des stocks qui permet de préciser que l'acteur ne fait que recevoir des messages du système, sans jamais lui en envoyer.
 
+Le choix du mode de payement par le client, conduit à séparer, grâce à une relation d'inclusion, la procédure générique de paiement du processus englobant de traitement du passage en caisse. Cela permet de décrire des cas d'utilisation spécialisés, faisant chacun apparaître des acteurs spécifiques.
+
+![découpe séquentielle du cas d'utilisation principal](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/caisse/png/02-caisse-elabor%C3%A9.png)
+
