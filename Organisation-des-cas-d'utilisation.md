@@ -31,7 +31,7 @@ Le _client de la banque_ à la possibilité de _Consulter son solde_. La relatio
 ![Relation d'extension entre cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!13-Relation%20d'extension%20entre%20cas%20d'utilisation.png)
 
 ### Généralisation / spécialisation entre cas d'utilisation
-Un client client de la banque à la possibilité de deposer de l'argent de deux manières différentes: _Déposer du numéraire _et _Déposer des chèques_. Le résultat des deux opérations est le même: augmenter la somme d'argent sur le compte du client.
+Un client client de la banque à la possibilité de deposer de l'argent de deux manières différentes: _Déposer du numéraire_ et _Déposer des chèques_. Le résultat des deux opérations est le même: augmenter la somme d'argent sur le compte du client.
 Déposer de l'argent : cas d'utilisation généralisé - abstrait - italique
 
 ![Relation d'extension entre cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!14-relation%20de%20generalisation%20entre%20cas%20d'utilisation.png)
