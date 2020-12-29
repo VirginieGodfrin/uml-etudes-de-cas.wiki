@@ -16,6 +16,7 @@
 * [Etude d'un terminal de point de vente](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etude-d'un-terminal-point-de-vente)
 > 1. [Réalisation du diagramme de cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/R%C3%A9alisation-du-diagramme-de-cas-d'utilisation)
 > 2. Description essentiel et réelle d'un cas d'utilisation (voir livre)
+> 3. [Description graphique des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Description-graphique-des-cas-d'utilisation-TRAITER-PASSAGE-CAISSE)
 
 
 
