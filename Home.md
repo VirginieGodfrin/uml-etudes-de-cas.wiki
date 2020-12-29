@@ -12,6 +12,12 @@
 > 6. [Organisation des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Organisation-des-cas-d'utilisation)
 > 7. [Dynamique globale: Interaction Overview Diagram](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Dynamique-Globale:-Interaction-Overview-Diagram)
 
+### Modélisation fonctionnelle: exercices corrigé et conseil méthodologique
+* [Etude d'un terminal de point de vente](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etude-d'un-terminal-point-de-vente)
+
+
+
+
 
 
 
