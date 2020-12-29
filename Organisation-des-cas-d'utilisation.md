@@ -42,4 +42,12 @@ Déposer de l'argent : cas d'utilisation généralisé - abstrait - italique
 ### Diagramme de cas d'utilisation complet du GAB:
 ![Diagramme de cas d'utilisation complet du GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!16-complet%20GAB.png)
 
+### Structuration des cas d'utilisation en packages
+Il est possible de regrouper les cas d'utilisation par acteur. Le cas d'utilisation inclus S'authentifier est mis dans un package à part, en tant que fragment commun. 
+![Diagramme de package des cas d'utilisation de GAB](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!18-diagramme%20de%20package%20des%20cas%20d'utilisation.png)
+
+Il est essuite possible de dessiner un diagramme de cas d'utilisation par package.
+
+![ud Poteur de carte](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/png/Model!17-Porteur%20de%20carte.png)
+
 
