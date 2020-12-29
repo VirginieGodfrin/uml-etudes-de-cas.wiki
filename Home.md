@@ -10,6 +10,7 @@
 > 4. [Description textuelle des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/GAB/use-case-retirer-de-l-argent.pdf)
 > 5. [Description graphique des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Description-graphique-des-cas-d'utilisation) 
 > 6. [Organisation des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Organisation-des-cas-d'utilisation)
+> 7. [Dynamique globale: Interaction Overview Diagram](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Dynamique-Globale:-Interaction-Overview-Diagram)
 
 
 
