@@ -17,6 +17,7 @@
 > 1. [Réalisation du diagramme de cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/R%C3%A9alisation-du-diagramme-de-cas-d'utilisation)
 > 2. Description essentiel et réelle d'un cas d'utilisation (voir livre)
 > 3. [Description graphique des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Description-graphique-des-cas-d'utilisation---Traiter-passage-caisse)
+> 4. [Realisation d'undiagramme d'états au niveau système](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/R%C3%A9alisation-d'un-diagramme-d'%C3%A9tats-au-niveau-syst%C3%A8me)
 
 
 
