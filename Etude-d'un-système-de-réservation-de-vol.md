@@ -1,4 +1,4 @@
-### les phases
+### les phrases
 1. Des compagnies aériennes proposent différents vols.
 2. Un vol est ouvert à la réservation et refermé sur ordre de la compagnie.
 3. Un client peut réserver un ou plusieurs vols, pour des passagers différents.
