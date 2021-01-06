@@ -25,7 +25,8 @@
 
 1. [Principes et definition de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Principes-et-d%C3%A9finitions-de-base)
 2. [Etude d'un système de réservation de vol](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etude-d'un-syst%C3%A8me-de-r%C3%A9servation-de-vol)
-
+> * [Etape 1 - Modélisation des phrases 1 et 2](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-1---Mod%C3%A9lisation-des-phrases-1-et-2)
+> * [Etape 2 - Modélisation des phrases 6, 7, et 10](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-2---Mod%C3%A9lisation-des-phrases-6,-7-et-10)
 
 
 
