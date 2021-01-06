@@ -24,6 +24,7 @@
 ### Modélisation Statique: étude de cas
 
 1. [Principes et definition de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Principes-et-d%C3%A9finitions-de-base)
+2. [Etude d'un système de réservation de vol](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etude-d'un-syst%C3%A8me-de-r%C3%A9servation-de-vol)
 
 
 
