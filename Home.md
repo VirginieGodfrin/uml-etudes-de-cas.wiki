@@ -20,6 +20,11 @@
 > 4. [Réalisation d'un diagramme d'états au niveau système](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/R%C3%A9alisation-d'un-diagramme-d'%C3%A9tats-au-niveau-syst%C3%A8me)
 > 5. [Conseils méthodologiques](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Conseils-m%C3%A9thodologiques)
 
+## Point de vue statique
+### Modélisation Statique: étude de cas
+
+
+
 
 
 
