@@ -23,6 +23,9 @@
 ## Point de vue statique
 ### Modélisation Statique: étude de cas
 
+1. [Principes et definition de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Principes-et-d%C3%A9finitions-de-base)
+
+
 
 
 
