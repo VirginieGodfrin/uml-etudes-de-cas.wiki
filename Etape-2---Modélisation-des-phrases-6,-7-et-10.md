@@ -8,7 +8,7 @@
 * Association multiples entre classes
 > La notion d'aéroport est complexe; elle fait partie du "métier".
 >
-> Pour indiquer que les deux aéroports liés au vol sont ordonnés (l'arrivée après le départ), il est possible d'ajouter une contrainte {ordered} du côté Aéroport. mais il existe une meilleure solution.
+> Pour indiquer que les deux aéroports liés au vol sont ordonnés (l'arrivée après le départ), il est possible d'ajouter une contrainte {ordered} du côté Aéroport. Mais il existe une meilleure solution.
 >
 > **Le concept UML de rôle** s'applique parfaitement dans cette situation. La façon la plus précise de procéder consiste donc à créer deux associations entre les classes _Vol_ et _Aéroport_, chacune affectée d'un rôle différent avec une multiplicité égale à 1.
 
