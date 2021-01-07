@@ -15,4 +15,5 @@
 ![modélisation complète des phrases 4 et 5](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/06-phrase%204-5%20Vol-Reservation-Passager%20.png)
 
 * Alternative aux phrases 4 et 5
+
 ![modélisation alternative des phrases 4 et 5](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/6b-phrase%204-5%20Vol-Passager-Reservation-Client.png)
