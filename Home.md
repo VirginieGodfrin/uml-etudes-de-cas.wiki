@@ -30,6 +30,7 @@
 > * [Etape 3 - Modélisation des phrases 8 et 9](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-3-Mod%C3%A9lisation-des-phrases-8-et-9)
 > * [Etape 4 - Modélisation des phrases 3, 4 et 5](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-4-mod%C3%A9lisation-des-phrases-3,-4-et-5)
 > * [Etape 5 - Ajout d'attributs, de contraintes et de qualificatifs](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-5-Ajout-d'attributs,-de-contraintes-et-de-qualificatifs)
+> * [Etape 6 - Utilisation de patterns d'analyse](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-6-Utilisation-de-patterns-d'analyse)
 
 
 
