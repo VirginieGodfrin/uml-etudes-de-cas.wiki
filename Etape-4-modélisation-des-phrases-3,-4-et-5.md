@@ -2,7 +2,7 @@
 * Une réservation concerne un seul vol et un seul passager.
 * Une réservation peut être annulée ou confirmé.
 
-1. Distinction entre concepts _Client_ et _Passager_
+* Distinction entre concepts _Client_ et _Passager_
 > 
 > Le concept client est fondamentale pour les aspect facturation et comptabilité, alors que le concept de passager est plus utile pour les aspects liées au vol lui-même.
 >
