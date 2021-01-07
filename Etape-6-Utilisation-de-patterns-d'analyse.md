@@ -17,7 +17,7 @@ Une compagnie à la possibilité d'ouvrir et fermé un Vol.
 
 ![Répartition des responsabilités entre VolGenerique et Vol](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/08-repartition%20des%20responsabilit%C3%A9%20Vol-VolG%C3%A9n%C3%A9rique.png)
 
-> Pattern de la métaclasse ou pattern "Type-Exemplaire" -> partage des responsabilités:
+> **Pattern de la métaclasse ou pattern "Type-Exemplaire"** -> partage des responsabilités:
 >
 > On a une classe XX qui possède trop de responsabilités, dont certaines ne sont pas propres à chaque instances.
 >
