@@ -18,6 +18,20 @@
 
 ![Répartition des responsabilités entre VolGenerique et Vol](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/08-repartition%20des%20responsabilit%C3%A9%20Vol-VolG%C3%A9n%C3%A9rique.png)
 
+> Pattern de la métaclasse ou pattern "Type-Exemplaire" -> partage des responsabilités:
+>
+> On a une classe XX qui possède trop de responsabilités, dont certaines ne sont pas propres à chaque instances.
+>
+> On répartit les propriétés sur une nouvelle classe TypeXX et sur la classe XX. On les relie par une association "*-1".
+>
+> La classe TypeXX est qualifiée de "métaclasse" car elle contient des des informations qui décrivent la classe XX.
+>
+> Paterne utile pour modéliser les livres d'une bibliothèque.
+>
+> La classe Livre serait la métaclasse (attributs : date de parution, ISBN, nombre de pages ... ).
+>
+> La classe ExemplaireLivre jouerait quant à elle le rôle de la classe XX avec un attribut état(neuf, moyen...)et une association vers Adhérent.
+
 
 
  
