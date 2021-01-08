@@ -23,7 +23,8 @@ Dans les deux cas on constate qu'au moins une association traverse la frontière
 
 ***
 
-** Si l'on place vol dans le package Vols:**
+**Si l'on place vol dans le package Vols:**
+
 Dans cette solution une seule relation traverse la frontière entre les packages: _Vol-Reservation_. Mais à elle toute seule, elle provoque une dépendance mutuelle.
 
 > * Navigabilité et dépendance:
@@ -36,7 +37,8 @@ Dans cette solution une seule relation traverse la frontière entre les packages
 
 ***
 
-** Si l'on place Vol dans le package Réservations:**
+**Si l'on place Vol dans le package Réservations:**
+
 Deux relations traversent les packages _Vol-CompagnieAérienne_ et_ Vol-VolGénérique_.
 > Dans la relation _Vol-VolGénérique_ la navigabilité unique de fait de_ Vol_ vers _VolGénérique_.
 >
