@@ -23,7 +23,7 @@ Dans les deux cas on constate qu'au moins une association traverse la frontière
 
 ***
 
-**Si l'on place vol dans le package Vols:**
+**Si l'on place Vol dans le package Vols:**
 
 Dans cette solution une seule relation traverse la frontière entre les packages: _Vol-Reservation_. Mais à elle toute seule, elle provoque une dépendance mutuelle.
 
