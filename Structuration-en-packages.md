@@ -46,7 +46,11 @@ Deux relations traversent les packages _Vol-CompagnieAérienne_ et_ Vol-VolGén�
 
 **On se retrouve d'office avec deux associations navigables dans des sens différents. Ce qui impose une dépendance mutuelle entre les packages.**
 
+***
 
+**Solution**
+
+![Diagramme de packages de la solution retenue](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/09-Diagrammes%20de%20package%20syst%C3%A8me%20de%20r%C3%A9servation%20de%20vols.png)
 
 
 
