@@ -21,7 +21,7 @@ Si l'on souhaite privilégier le critère "durée de vie des objets", on la plac
 
 Dans les deux cas on constate qu'au moins une association traverse la frontière entre les packages. **Si l'une de ces association est bidirectionnelle elle induit une dépendance mutuelle**. **Afin d'augmenter la modularité et l'évolutivité d'une application, les dépendances mutuelles ou cycliques doivent être réduites.**
 
-* ** Si l'on place vol dans le package Vols:**
+*** Si l'on place vol dans le package Vols:**
 Dans cette solution une seule relation traverse la frontière entre les packages: _Vol-Reservation_. Mais à elle toute seule, elle provoque une dépendance mutuelle.
 
 > * Navigabilité et dépendance:
@@ -32,7 +32,7 @@ Dans cette solution une seule relation traverse la frontière entre les packages
 
 **Afin d'éliminer une des deux dépendances nous allons privilégier un sens de navigation. Une réservation est d'office liée à un vol. Alors qu'un vol peut exister par lui même dépendamment de toute réservation.**
 
-* ** Si l'on place Vol dans le package Réservations:**
+*** Si l'on place Vol dans le package Réservations:**
 Deux relations traversent les packages _Vol-CompagnieAérienne_ et_ Vol-VolGénérique_.
 > Dans la relation _Vol-VolGénérique_ la navigabilité unique de fait de_ Vol_ vers _VolGénérique_.
 >
