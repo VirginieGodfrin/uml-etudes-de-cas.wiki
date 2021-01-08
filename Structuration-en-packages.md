@@ -11,6 +11,8 @@
 
 2. Indépendance : Renforcer le decoupaege initial en s'efforçant de minimiser les dépendances entre les packages.
 
+***
+
 **Deux Packages : Vols et Réservation (Voir livre).**
 * Le problème se situe à niveau de la classe Vol, la positionne t'on dans le package Vol ou le package Réservation ?
 
@@ -31,8 +33,10 @@ Dans cette solution une seule relation traverse la frontière entre les packages
 
 * Si l'on place Vol dans le package Réservations:
 Deux relations traversent les packages Vol-CompagieAérienne et Vol-VolGénérique.
-* Dans la relation Vol-VolGénérique la navigabilité unique de fait de Vol vers VolGénérique.
-* Dans la relation Vol-CompagieAérienne La navigabilité est obligatoire de compagnieAerrienne vers Vol : "Un vol est ouvert à la réservation et refermé sur ordre de la compagnie."
+> Dans la relation Vol-VolGénérique la navigabilité unique de fait de Vol vers VolGénérique.
+>
+> Dans la relation Vol-CompagieAérienne La navigabilité est obligatoire de compagnieAerrienne vers Vol : "Un vol est ouvert à la réservation et refermé sur ordre de la compagnie."
+
 **On se retrouve d'office avec deux associations navigables dans des sens différents. Ce qui impose une dépendance mutuelle entre les packages.**
 
 
