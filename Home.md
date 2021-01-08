@@ -32,7 +32,7 @@
 > * [Etape 5 - Ajout d'attributs, de contraintes et de qualificatifs](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-5-Ajout-d'attributs,-de-contraintes-et-de-qualificatifs)
 > * [Etape 6 - Utilisation de patterns d'analyse](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-6-Utilisation-de-patterns-d'analyse)
 > * [Etape 7 - Structuration en Packages](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Structuration-en-packages)
-> * [Etape 8 - Invertion des dépendances](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-8-Inversion-des-d%C3%A9pendances)
+> * [Etape 8 - Inversion des dépendances](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-8-Inversion-des-d%C3%A9pendances)
 
 
 
