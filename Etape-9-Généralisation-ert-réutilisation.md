@@ -40,6 +40,11 @@ Les classes _Client_ et _Passager_ sont également communes aux deux types de r�
 
 ![Introduction de la classe abstraite Réservation par généralisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/15-Introduction%20de%20la%20classe%20abstraite%20Reservation%20par%20g%C3%A9n%C3%A9ralisation.png)
 
+* Schéma global des packages
+
+![introduction du package généralisé reservation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/reservation-vol/png/16-introduction%20du%20package%20g%C3%A9n%C3%A9ralis%C3%A9%20Reservation.png)
+
+
 
 
 
