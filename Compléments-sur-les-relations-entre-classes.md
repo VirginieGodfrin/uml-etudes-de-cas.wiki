@@ -23,4 +23,18 @@ l'arbre est incomplet, il existe d'autres périphériques...
 
 ![diagrammes de classes des phrases 3 et 4](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/02-specialisation-g%C3%A9n%C3%A9ralisation.png)
 
+**"Ou exclusif" {xor}**: _Un compte bancaire peut appartenir à une personne physique ou morale_
+
+* Peut être modélisée grâce à la contrainte prédéfinie {xor} entre les deux associations qui portent une multiplicité strictement égale à 1.
+
+![diagramme de classe de la phrase5](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/03-ou-exclusif.png)
+
+* Une autre solution consiste à introduire une classe abstraite Personne, la spécialisation jouant implicitement le rôle du "ou exclusif"
+
+![diagramme de classe bis de la phrases 5](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/04-classe%20abstraite-sp%C3%A9cialisation.png)
+
+
+
+
+
 
