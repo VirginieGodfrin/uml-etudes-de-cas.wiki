@@ -41,6 +41,10 @@ Modélisation des entités qui ont un nom et une adresse unique par une classe a
 
 ![le pattern Party](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/05-pattern%20Party.png)
 
+### [Deux personnes peuvent être mariées](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Deux-personnes-peuvent-%C3%AAtre-mari%C3%A9es)
+
+
+
 
 
 
