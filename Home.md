@@ -36,8 +36,8 @@
 > * [Etape 9 - Généralisation et réutilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-9-G%C3%A9n%C3%A9ralisation-ert-r%C3%A9utilisation)
 
 ### Modélisation Statique: excercices corrigés et conseils méthodologiques
-> 1. [Compléments sur les relations entre classes](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Compl%C3%A9ments-sur-les-relations-entre-classes)
-> 2. modélisation du domaine en pratique
+1. [Compléments sur les relations entre classes](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Compl%C3%A9ments-sur-les-relations-entre-classes)
+2. modélisation du domaine en pratique
 > * [Le stylo et le feutre](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-du-domaine---utilisation-d'un-stylo-et-feutre)
 
 
