@@ -36,7 +36,7 @@
 > * [Etape 9 - Généralisation et réutilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Etape-9-G%C3%A9n%C3%A9ralisation-ert-r%C3%A9utilisation)
 
 ### Modélisation Statique: excercices corrigés et conseils méthodologiques
->[Compléméents sur les relations entre classes](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Compl%C3%A9ments-sur-les-relations-entre-classes)
+> 1. [Compléméents sur les relations entre classes](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Compl%C3%A9ments-sur-les-relations-entre-classes)
 
 
 
