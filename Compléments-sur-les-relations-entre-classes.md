@@ -43,6 +43,7 @@ Modélisation des entités qui ont un nom et une adresse unique par une classe a
 
 ### [Deux personnes peuvent être mariées](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Deux-personnes-peuvent-%C3%AAtre-mari%C3%A9es)
 
+### [Diagramme de classes: d'un modèle simple mais peu évolutif à un modèle souple, mais complexe](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Diagramme-de-classes:-d'un-mod%C3%A8le-simple-peu-%C3%A9volutif,-%C3%A0-un-mod%C3%A8le-souple,-mais-complexe...)
 
 
 
