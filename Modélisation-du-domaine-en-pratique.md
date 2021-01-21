@@ -20,3 +20,14 @@
 
 ![modélisation feutre stylo](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/10-feutre-stylos.png)
 
+### la contrainte {frozen}
+* Est utilisée sur un attribut pour indiqué que sa valeur ne change jamais pendant la vie d'un objet (la marque d'un _pen_).
+* Est utilisée sur une relation, pour indiquée que le lien ne peut plus être modifé après sa création (le lien entre _Pen_ et _Corp_ et pas entre _Feutre_ et _Bouchon_)
+* Par défaut les attributs et les associations ne sont pas {frozen}
+
+![dexième version du modèle avec contrainte frozen](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/11-feutre-stylos-frozen.png)
+
+
+
+
+
