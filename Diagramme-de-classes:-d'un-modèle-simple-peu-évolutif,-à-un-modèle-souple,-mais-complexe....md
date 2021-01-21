@@ -12,7 +12,7 @@
 
 Le premier et le dernier modèle sont "légaux", le premier est très peu évolutif. Le dernier plus complexe à implémenter, il est très souple. Il résistera longtemps à l'évolution des besoins utilisateurs.
 
-La super-classe  Ville n'est pas abstraite. Elle ne possède qu'une seule sous-classe. L'objectif d'une classe abstraite est de factoriser des propriétés communes à plusieurs sous-classes, et non pas à une seule. Il est possible qu'un modèle complet contienne une spécialisation unique. Dans ce cas la super-classe ne doit pas être abstraite.
+La super-classe _Ville_ n'est pas abstraite. Elle ne possède qu'une seule sous-classe. L'objectif d'une classe abstraite est de factoriser des propriétés communes à plusieurs sous-classes, et non pas à une seule. Il est possible qu'un modèle complet contienne une spécialisation unique. Dans ce cas la super-classe ne doit pas être abstraite.
 
 _**Redefines**_
 
