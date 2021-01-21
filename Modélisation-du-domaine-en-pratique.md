@@ -1,4 +1,4 @@
-* _Le feutre et le stylos_
+### _Le feutre et le stylos_
 
 * Nous identifions deux classes _Feutre_ et _Stylo_
 * Genéralisation/spécialisation avec la classe abstraite _Pen_
