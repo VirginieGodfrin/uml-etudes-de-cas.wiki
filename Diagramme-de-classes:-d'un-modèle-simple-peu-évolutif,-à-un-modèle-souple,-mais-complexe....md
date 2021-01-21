@@ -8,7 +8,7 @@
 
 * Une capitale est une ville, mais elle possède des propriétés spécifiques (sous-classe)
 
-![Solution avec super-classe concrète](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/09-capital-ville-super-classe.png)
+![Solution avec super-classe concrète](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/09-capitale-ville-super-classe.png)
 
 Le premier et le dernier modèle sont "légaux", le premier est très peu évolutif. Le dernier plus complexe à implémenter, il est très souple. Il résistera longtemps à l'évolution des besoins utilisateurs.
 
