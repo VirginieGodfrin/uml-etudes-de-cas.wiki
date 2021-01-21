@@ -37,6 +37,8 @@
 
 ### Modélisation Statique: excercices corrigés et conseils méthodologiques
 > 1. [Compléments sur les relations entre classes](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Compl%C3%A9ments-sur-les-relations-entre-classes)
+> 2. modélisation du domaine en pratique
+> * [Le stylo et le feutre](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-du-domaine---utilisation-d'un-stylo-et-feutre)
 
 
 
