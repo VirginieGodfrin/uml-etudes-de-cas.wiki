@@ -39,6 +39,7 @@
 1. [Compléments sur les relations entre classes](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Compl%C3%A9ments-sur-les-relations-entre-classes)
 2. Modélisation du domaine en pratique
 > * [Le stylo et le feutre](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-du-domaine---utilisation-d'un-stylo-et-feutre)
+> * [Le jeu d'échec](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Le-jeu-d'%C3%A9chec)
 
 
 
