@@ -1,6 +1,6 @@
 ![modélisation d'un echiquier et de ses cases](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/12-echiquier-case.png)
 
-> Par le biais de la promotion possible de chaque pion en huitième rangée, un joueur peut ainsi posséder jusqu'à neuf dames, dix tous, cavaliers ou fous.
+> Par le biais de la promotion possible de chaque pion en huitième rangée, un joueur peut ainsi posséder jusqu'à neuf dames, dix tours, cavaliers ou fous.
 
 ![modélisation des pièces de chaque joueurs](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/13-joueur-pieces.png)
 
