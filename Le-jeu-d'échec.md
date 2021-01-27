@@ -10,8 +10,8 @@
 
 ![modélisation complète de l'échiquier et des pièces](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/14-echiqier-pi%C3%A8ces.png)
 
-> Une partie est une suite ordonnée de coups
+> Une partie est une suite ordonnée de coups.
 
-> le résultat d'une partie est l'une des trois possibilités suivantes: gain blanc, gain noir, partie nulle. On modélise cela par une **énumération**
+> le résultat d'une partie est l'une des trois possibilités suivantes: gain blanc, gain noir, partie nulle. On modélise cela par une **énumération**.
 
 ![Modélisation détaillée du déroulement de la partie](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/15-deroulement-partie.png)
