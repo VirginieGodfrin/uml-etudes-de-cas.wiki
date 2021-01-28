@@ -1,3 +1,5 @@
+## Limitations de la relation de composition
+
 * les voitures et les moteurs possèdent un moteur.
 * Les voitures ont des roues.
 * Les bateaux ont des hélices.
