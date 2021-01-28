@@ -41,6 +41,7 @@
 > * [Le stylo et le feutre](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-du-domaine---utilisation-d'un-stylo-et-feutre)
 > * [Le jeu d'échec](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Le-jeu-d'%C3%A9chec)
 3. [Les classes structurées UML2](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Les-classes-structur%C3%A9es-UML-2)
+4. [Découverte d'un paterne](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/D%C3%A9couverte-d'un-%22pattern%22)
 
 
 
