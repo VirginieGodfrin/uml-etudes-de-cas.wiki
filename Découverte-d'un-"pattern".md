@@ -22,7 +22,7 @@ A noté la double raltion asymétrique entre les classes Repertoire et Element:
 
 ### Le Pattern "Composite"
 
-Le paterne fournit une solution élégante pour modéliser des structures arborescentes qui représentent des hiérarchies composant/composé. Le client peut ainsi traiter de la même façon les objets individuels (feuilles) et leurs combinaisons (composites).
+Ce pattern fournit une solution élégante pour modéliser des structures arborescentes qui représentent des hiérarchies composant/composé. Le client peut ainsi traiter de la même façon les objets individuels (feuilles) et leurs combinaisons (composites).
 
 ![pattern composite](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/23-composite.png)
 
