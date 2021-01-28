@@ -3,7 +3,7 @@
 * Les bateaux ont des hélices.
 * Les moteurs sont composés de la même manière.
 * Une instance de moteur ne peut pas appartenir simultanément à une instance de voiture et une instance de bateau.
-* l'instance de moteur est détruite lorsque que sont instance conteneur est détruite.
+* L'instance de moteur est détruite lorsque que sont instance conteneur est détruite.
 
 ![modélisation de l'utilisation d'un moteur dans un bateu ou une voiture](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/16-moteur-xor.png)
 
