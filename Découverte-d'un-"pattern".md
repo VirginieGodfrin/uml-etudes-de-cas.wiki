@@ -8,7 +8,7 @@
 
 ![première version du modèle](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-4/png/21-A-gestion%20de%20fichier.png)
 
-* Les trois composition son qualifiées chacune avec l'attribut nom. ce qualificatif représente en fait le nom relatif de chaque élément dans son répertoire englobant.
+* Les trois compositions son qualifiées chacune avec l'attribut nom. Ce qualificatif représente en fait le nom relatif de chaque élément dans son répertoire englobant.
 
 * Dans ce modèle rien n'empêche qu'un fichier ou qu'un raccourci aient le même nom. Le qualificatif doit être unique pour tout type d' élément contenu dans un répertoire. Et nom pas un qualificatif pour chacun.
 
