@@ -47,7 +47,8 @@
 ### Modélisation dynamique: étude de cas
 * [Principes et definition de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-dynamique:-principes-et-d%C3%A9finitions-de-base)
 * Etude d'un Publiphone à pièce (voir livre)
-1. [Identification des acteurs et des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Identification-des-acteurs-et-des-cas-d'utilisation) 
+1. [Identification des acteurs et des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Identification-des-acteurs-et-des-cas-d'utilisation)
+2. [Réalisation du diagramme de séquence système](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/R%C3%A9alisation-du-diagramme-de-s%C3%A9quence-syst%C3%A8me)
 
 
 
