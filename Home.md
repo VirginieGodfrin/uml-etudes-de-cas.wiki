@@ -43,7 +43,9 @@
 3. [Les classes structurées UML2](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Les-classes-structur%C3%A9es-UML-2)
 4. [Découverte d'un pattern](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/D%C3%A9couverte-d'un-%22pattern%22)
 
-
+## Point de vue dynamique
+### Modélisation dynamique: étude de cas
+* [Principes et definition de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-dynamique:-principes-et-d%C3%A9finitions-de-base)
 
 
 
