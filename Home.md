@@ -49,12 +49,4 @@
 * Etude d'un Publiphone à pièce (voir livre)
 1. [Identification des acteurs et des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Identification-des-acteurs-et-des-cas-d'utilisation)
 2. [Réalisation du diagramme de séquence système](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/R%C3%A9alisation-du-diagramme-de-s%C3%A9quence-syst%C3%A8me)
-
-
-
-
-
-
-
-
-
+3. [Représentation du contexte dynamique](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Publiphone-%C3%A0-pi%C3%A8ce---Repr%C3%A9sentation-du-contexte-dynamique)
