@@ -46,6 +46,9 @@
 ## Point de vue dynamique
 ### Modélisation dynamique: étude de cas
 * [Principes et definition de base](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Mod%C3%A9lisation-dynamique:-principes-et-d%C3%A9finitions-de-base)
+* Etude d'un Publiphone à pièce (voir livre)
+1. [Identification des acteurs et des cas d'utilisation](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Identification-des-acteurs-et-des-cas-d'utilisation) 
+
 
 
 
