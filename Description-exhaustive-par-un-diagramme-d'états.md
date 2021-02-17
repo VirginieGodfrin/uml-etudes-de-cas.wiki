@@ -51,7 +51,15 @@ Il est préférable d'en un premier temps de modifier une donnée par une action
 > Réalisation d'effets en entrée "entry" ou en sortie "exit".
 >
 > Lorsqu'il y a sous état, une transition ramène forcément l'objet dans le sous-état initial.
- 
+
+* Transition interne: elle rprésente un couple (évènement/effet) qui n'a aucune influence sur l'état courant. La transition interne est ainsi notée à l'intérieur du symbole de l'état.
+
+![solution correcte avec transition interne factorisée](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/09-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
+
+nb: lorsqu'il n'y a pas d'effet secondaire, on préfère utiliser la transition propre qui est plus visuelle.
+
+
+  
 
 
 
