@@ -41,6 +41,18 @@ Il est préférable d'en un premier temps de modifier une donnée par une action
 
 ![Prise en compte de la gestion du crédit](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/08-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
 
+### Ajouter des pièces à tout moment - Transition propre / transition interne
+
+* Transition propre: l'objet quitte son état de départ pour le retrouver.
+>Effets secondaires:
+>
+> Interruption et redémarrage d'une activité durable.
+>
+> Réalisation d'effets en entrée "entry" ou en sortie "exit".
+>
+> Lorsqu'il y a sous état, une transition ramène forcément l'objet dans le sous-état initial.
+ 
+
 
 
 
