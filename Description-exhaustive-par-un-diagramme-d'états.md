@@ -18,6 +18,8 @@ Cette manière de procéder permet de découper le diagramme d'états en deux ni
 * Un premier niveau ne faisant apparaître que les états _Raccroché_ et _Décroché_
 * Un second niveau correspondant à la décomposition de _Décroché_
 
+![représentation des deux états de plus haut niveau](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/06-diagramme%20etats%20-%20haut%20niveau%20-%20T%C3%A9l%C3%A9phoner.png)
+
 
 
 
