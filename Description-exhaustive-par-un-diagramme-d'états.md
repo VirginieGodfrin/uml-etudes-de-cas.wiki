@@ -20,6 +20,29 @@ Cette manière de procéder permet de découper le diagramme d'états en deux ni
 
 ![représentation des deux états de plus haut niveau](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/06-diagramme%20etats%20-%20haut%20niveau%20-%20T%C3%A9l%C3%A9phoner.png)
 
+### Comment le crédit de l'appelant peut-il atteindre 0.2 ?
+
+Pour que le crédit atteigne 0.2, il faut que l'appelant introduise une ou plusieurs pièces.
+
+Nous plaçons une transition propre (qui ramène vers l'état de départ) sur l'état "Attente pièces".
+
+Un attribut _crédit_ est incrémenté à chaque introduction de pièce.
+
+Il est préférable d'en un premier temps de modifier une donnée par une action ou activité et ensuite la testée.
+
+![Incrémentation crédit](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/07-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
+
+### Gestion du crédit de l'appelant
+
+* Dès que le crédit dépasse 0.2 la transition de changement "when" amène le Publiphone en l'état "Attente numéro".
+* A partir de _débuterComm_ le crédit est décrémenté régulièrement, l'action _taxer_ représente la chute d'une pièce à chaque impulsion.
+* Action de rendre les pièce quand l'appelant raccroche.
+* Introduction du nouvel état "Fin communication": la communication est intérrompue par le Publiphone faute de crédit suffisant.
+
+![Prise en compte de la gestion du crédit](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/08-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
+
+
+
 
 
 
