@@ -90,6 +90,28 @@ l'activation du pseudo-état "history" permet à un super état de se souvenir d
 
 ![Modélisation complète de toutes les phrases de l'énoncé](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/11-mod%C3%A9lisation-compl%C3%A8te-t%C3%A9l%C3%A9phoner.png)
 
+### Diagramme de contexte statique étendu
+
+* Les opération publiques correspondent aux noms des messages émis par les acteurs.
+* Les opérations privées correspondent aux noms des messages envoyés à soi-même.
+* Les attributs correspondent aux noms des données rémanentes, manipulées dans les effets ou les conditions.
+
+> l'activité durable _do/ transmettreVoix_ peut être ajoutée à la liste des opérations privées.
+
+> _verifierPièce_ -> [p ok]
+
+> Les attributs intéressants: la donnée la plus importante gérée par le publiphone est _crédit_ on peut éliminer du diagramme les opérations implicites de lecture ou écriture (_incrémenterCredit, taxer_).
+
+![diagramme de contexte etendu](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/12-diagramme%20de%20contexte%20etendu-%20telephoner.png)
+
+
+
+
+
+
+
+
+
 
 
 
