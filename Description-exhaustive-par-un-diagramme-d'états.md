@@ -58,6 +58,11 @@ Il est préférable d'en un premier temps de modifier une donnée par une action
 
 nb: lorsqu'il n'y a pas d'effet secondaire, on préfère utiliser la transition propre qui est plus visuelle.
 
+* History
+l'activation du pseudo-état "history" permet à un super état de se souvenir du dernier sous-état séquentiel qui était actif avant une transition sortante, une transition vers l'état history rend à nouveau actif le dernier sous-état actif, au lieu de ramener vers le sous-état initial.
+
+![Solution correcte alternative avec pseudo-état](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/10-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
+
 
   
 
