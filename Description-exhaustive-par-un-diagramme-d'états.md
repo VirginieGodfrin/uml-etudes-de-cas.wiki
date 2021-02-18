@@ -65,7 +65,7 @@ l'activation du pseudo-état "history" permet à un super état de se souvenir d
 
 ### Fin 
 
-_Après l'introduction de la monnaie, l'utilisateur à 2 minutes pour composer son numéro (délai décomposé par le standard)_
+#### _Après l'introduction de la monnaie, l'utilisateur à 2 minutes pour composer son numéro (délai décomposé par le standard)_
 
 -> Deux messages:
 
@@ -76,15 +76,15 @@ _Après l'introduction de la monnaie, l'utilisateur à 2 minutes pour composer s
 
 **Send**: le mot clé "send" représente le fait d'envoyer un message à un autre objet sur déclenchement d'une transition. Syntaxe: "/send cible.message".
 
-_La ligne peut être libre ou occupée._
+#### _La ligne peut être libre ou occupée._
 
 -> Le standard renvoie un état ligne(occupée), 
 
-_L'appelé ne décroche pas._
+#### _L'appelé ne décroche pas._
 
 -> Le standard renvoie un message _timeoutAppel_ qui produit une erreur.
 
-_Le correspondant peut raccrocher le premier_
+#### _Le correspondant peut raccrocher le premier_
 
 -> Transition entre les états "Communication" et "Fin communication"
 
