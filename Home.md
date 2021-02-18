@@ -53,4 +53,5 @@
 4. [Description exhaustive par un diagramme d'états](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Description-exhaustive-par-un-diagramme-d'%C3%A9tats)
 
 ### Modélisation dynamique: exercices corrigés et conseils méthodologiques
-* 
+* Concepts de base du diagramme d'états
+1. [Diagramme d'états d'une partie d'échecs](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Diagramme-d'%C3%A9tats-d'une-partie-d'%C3%A9checs)
