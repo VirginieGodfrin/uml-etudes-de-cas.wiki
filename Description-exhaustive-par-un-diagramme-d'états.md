@@ -104,6 +104,16 @@ l'activation du pseudo-état "history" permet à un super état de se souvenir d
 
 ![diagramme de contexte etendu](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/12-diagramme%20de%20contexte%20etendu-%20telephoner.png)
 
+> ### Le diagramme de contexte statique étendu est un diagramme de contexte statique dans lequel nous ajoutons des attributs et des opérations de niveau système à la classe qui représente le système (appréhendé comme une boîte noire), ainsi qu'aux acteurs non-humains.
+
+Sur un acteur non-humain, la liste des opérations représente son interface (au sens d'une API, par exemple) telle qu'elle est utilisée par le système étudié.
+
+* "-": privé
+* "+": public
+* "=": permet de spécifier la valeur initiale d'un attribut 
+
+
+
 
 
 
