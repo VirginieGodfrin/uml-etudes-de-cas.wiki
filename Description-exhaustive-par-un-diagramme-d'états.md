@@ -5,7 +5,7 @@ Approche itérative et incrémentale.
 ![version préliminaire du diagramme de contexte dynamique](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/05-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
 
 **When**
-Évènement interne. la plupart des évènements qui déclenchent les transition entre états correspondent à la réception d'un message émis par un acteur. Seul le passage de l'état "Attente pièces" à l'état "Attente numéro" est provoqué par un évènement interne au Publiphone: la détection du dépassement du seuil des 0.2.
+Évènement interne. la plupart des évènements qui déclenchent les transitions entre états correspondent à la réception d'un message émis par un acteur. Seul le passage de l'état "Attente pièces" à l'état "Attente numéro" est provoqué par un évènement interne au Publiphone: la détection du dépassement du seuil des 0.2.
 
 ### Solution élégante
 
