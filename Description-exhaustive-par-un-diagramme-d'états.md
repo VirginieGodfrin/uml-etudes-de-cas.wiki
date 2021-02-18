@@ -63,6 +63,37 @@ l'activation du pseudo-état "history" permet à un super état de se souvenir d
 
 ![Solution correcte alternative avec pseudo-état](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/10-Diagramme%20d'%C3%A9tat%20-%20Utilisation%20du%20publiphone.png)
 
+### Fin 
+
+_Après l'introduction de la monnaie, l'utilisateur à 2 minutes pour composer son numéro (délai décomposé par le standard)_
+
+-> Deux messages:
+
+* _timerNumérotation_: envoyé par le publiphone au standard.
+* _timeoutNumérotation_: envoyé par le standard au Publiphone.
+
+-> Nous avons une transition qui sera déclechée par la réception du message timeoutNumérotation
+
+**Send**: le mot clé "send" représente le fait d'envoyer un message à un autre objet sur déclenchement d'une transition. Syntaxe: "/send cible.message".
+
+_La ligne peut être libre ou occupée._
+
+-> Le standard renvoie un état ligne(occupée), 
+
+_L'appelé ne décroche pas._
+
+-> Le standard renvoie un message _timeoutAppel_ qui produit une erreur.
+
+_Le correspondant peut raccrocher le premier_
+
+-> Transition entre les états "Communication" et "Fin communication"
+
+![Modélisation complète de toutes les phrases de l'énoncé](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/publiphone/png/11-mod%C3%A9lisation-compl%C3%A8te-t%C3%A9l%C3%A9phoner.png)
+
+
+
+
+
 
   
 
