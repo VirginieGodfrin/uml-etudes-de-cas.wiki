@@ -55,4 +55,7 @@
 ### Modélisation dynamique: exercices corrigés et conseils méthodologiques
 * Concepts de base du diagramme d'états
 1. [Une partie d'échecs](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Diagramme-d'%C3%A9tats-d'une-partie-d'%C3%A9checs)
-2. [Le reveil matin](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Le-r%C3%A9veil-matin)
+2. [Le réveil matin](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Le-r%C3%A9veil-matin)
+*Concepts avancés du diagramme d'états
+1. Montre à cadran numérique
+2. Le vidéoprojecteur
