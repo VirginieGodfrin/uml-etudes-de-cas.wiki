@@ -7,3 +7,13 @@
 
 ![diagramme d'états préliminaire de la montre à cadran numérique](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-6/png/05-SD-montre%20num%C3%A9rique.png)
 
+## Concepts avancés du diagramme d'états
+
+### Évènement temporel
+
+* Quand on appuie sur le bouton avance plus de deux secondes, les heures ou les minutes s'incrémentent rapidement jusqu'à ce qu'il se produise un relâchement dans la pression du bouton.
+
+![diagramme d'état de la montre à cadran numérique](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-6/png/06-SD-montre%20num%C3%A9rique.png)
+
+> Puisque la durée de pression sur le bouton influe sur le comportement de la montre, un nouvel évènement est inttroduit "relâchement bouton avance" afin de pouvoir gérer le temps de pression.
+ 
