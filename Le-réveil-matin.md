@@ -28,7 +28,7 @@ Pour ce on ajoute une activité durable _sonner_ à l'état _Sonnerie_ et une tr
 >
 > Finie: Elle peut être interrompue par un évènement, mais elle cesse de toute façon d'elle même après un certain temps, ou quand une certaine condition est remplie.
 >
-> transition automatique ou transition de complétion d'une activitée finie est représentée sans nom d'état ni mot-clé.
+> Une transition automatique ou transition de complétion d'une activitée finie est représentée sans nom d'état ni mot-clé.
 
 
 
