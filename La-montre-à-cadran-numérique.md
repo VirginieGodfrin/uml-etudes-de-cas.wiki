@@ -16,4 +16,16 @@
 ![diagramme d'état de la montre à cadran numérique](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-6/png/06-SD-montre%20num%C3%A9rique.png)
 
 > Puisque la durée de pression sur le bouton influe sur le comportement de la montre, un nouvel évènement est inttroduit "relâchement bouton avance" afin de pouvoir gérer le temps de pression.
+
+### Régions concurrentes
+
+* Bouton éclairage: en le pressant, on éclaire le cadran de la montre, jusqu'à ce qu'on le relâche.
+* Bouton alarme: fonctionnalité classique d'alarme.
+
+Nous sommes en présence de trois comportements concurrents:
+* La gestion de l'affichage
+* La gestion de l'alarme
+* La gestion de l'éclairage
+
+  
  
