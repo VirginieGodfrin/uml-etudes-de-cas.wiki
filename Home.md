@@ -62,3 +62,7 @@
 2. Le vidéoprojecteur (voir livre)
 3. Diagramme d'états hiérarchique (voir livre)
 
+* Concepts de base du diagramme d'activité
+1. [Recette de cuisine](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Recette-de-cuisine)
+
+
