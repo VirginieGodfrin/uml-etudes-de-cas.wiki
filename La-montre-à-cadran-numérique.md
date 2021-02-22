@@ -23,11 +23,17 @@
 * Bouton alarme: fonctionnalité classique d'alarme.
 
 Nous sommes en présence de trois comportements concurrents:
+
 * La gestion de l'affichage
+
 ![diagramme d'états de la gestion de l'affichage](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-6/png/07-SD-affichage%20montre%20num%C3%A9rique.png)
+
 * La gestion de l'alarme
+
 ![diagramme d'états de la gestion de l'alarme](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-6/png/08-SD-gestion%20de%20l'alarme.png)
+
 * La gestion de l'éclairage
+
 ![diagramme d'états de la gestion de l'alarme](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/chap-6/png/09-SD-gestion%20eclairage.png)
 
 Pour faire en sorte que ces trois diagrammes décrivent le comportement de la montre à cadran numérique, il est possible d'utilisé le diagramme de structure composite ou de composant.
