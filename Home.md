@@ -58,5 +58,7 @@
 2. [Le réveil matin](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/Le-r%C3%A9veil-matin)
 
 * Concepts avancés du diagramme d'états
-1. Montre à cadran numérique
-2. Le vidéoprojecteur
+1. [Montre à cadran numérique$](https://github.com/VirginieGodfrin/uml-etudes-de-cas/wiki/La-montre-%C3%A0-cadran-num%C3%A9rique)
+2. Le vidéoprojecteur (voir livre)
+3. Diagramme d'états hiérarchique (voir livre)
+
