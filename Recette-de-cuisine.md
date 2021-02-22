@@ -20,6 +20,27 @@
 
 ![diagramme d'activité avec input et output pins](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/recette-cuisine/png/03-Mousse%20au%20chocolat%20-pins.png)
 
+### Région d'expansion: la boucle sur le remplissage des ramequins
+
+Une région d’expansion est un nœud d'activité structuré qui s’exécute une fois pour chaque élément dans une collection d'entrée.
+
+![exemple de région d'expansion](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/recette-cuisine/png/04-Mousse%20au%20chocolat%20-region%20d'expension.png)
+
+### Région d'expansion et flot d'exception
+
+![diagramme d'activité complété de la recette de la mousse au chocolat](https://github.com/VirginieGodfrin/uml-etudes-de-cas/blob/master/recette-cuisine/png/05-Mousse%20au%20chocolat%20-%20exception.png)
+
+* Nœud final : permet d'exprimer le fait que si le cuisiner rate la séparation du jaune et du blanc, il ne remplit pas les noeuds d'expansion de sortie.
+
+* Région interruptible: un ensemble de nœuds et d'arcs d'activités au sein duquel l'activité se termine si l’événement désigné se produit. L'évènement d’interruption est signifié par une flèche éclaire partant de l'intérieur de la région interruptible et se dirigeant vers la bordure du gestionnaire d'interruption.
+
+
+
+
+
+
+
+
  
 
 
